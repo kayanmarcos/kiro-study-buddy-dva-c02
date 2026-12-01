@@ -89,11 +89,14 @@ D) [Option D]
 QUESTION [N] of [TOTAL]
 Exam: [Exam Context exam_code]
 Domain: [Primary exam domain being tested]
-⚠️ Select TWO
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ⚠️⚠️ SELECT TWO ANSWERS ⚠️⚠️
 
 [Scenario-based question text]
 (Select TWO.)
+
+👉 Mark 2 options:
 
 A) [Option A]
 B) [Option B]
@@ -111,11 +114,14 @@ E) [Option E]
 QUESTION [N] of [TOTAL]
 Exam: [Exam Context exam_code]
 Domain: [Primary exam domain being tested]
-⚠️ Select THREE
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ⚠️⚠️ SELECT THREE ANSWERS ⚠️⚠️
 
 [Scenario-based question text]
 (Select THREE.)
+
+👉 Mark 3 options:
 
 A) [Option A]
 B) [Option B]
@@ -135,6 +141,7 @@ F) [Option F]
 - There MUST be a blank line between the last answer option and the timer prompt
 - Format: `A) [text]` then newline, `B) [text]` then newline, etc. — NEVER `A) [text] B) [text] C) [text]` on a single line
 - This applies to ALL question types (multiple choice, select two, select three)
+- For multiple response questions, the "SELECT TWO/THREE ANSWERS" banner MUST be a markdown heading placed right below the header box, and the "👉 Mark N options:" line MUST appear right before the options. In a terminal, a small "Select TWO" line is easy to miss, and on the real exam a single missing selection makes the whole question wrong.
 
 4. Wait for **"Ready"** to be entered
 
@@ -151,6 +158,8 @@ For multiple choice: enter one letter (e.g., B).
 For multiple response (select two): enter both letters (e.g., A, D).
 For multiple response (select three): enter three letters (e.g., A, C, E).
 ```
+
+For multiple response questions, add a reminder line above the instructions: `⚠️ Reminder: this question asks for [TWO/THREE] letters.`
 
 4. Wait for the answer and justification
 
@@ -445,6 +454,7 @@ After displaying the Exam Transcript in chat, offer the option to save it as a m
 8. **Official sources** — Base all questions on real AWS service capabilities. Use the AWS Documentation MCP server to verify service features before including them in questions. Do NOT invent service features.
 9. **No code** — Questions should never require reading or writing code. They test architectural decision-making, not implementation.
 10. **Exam scope** — Only generate questions about services and topics that are in scope for the active exam. Use the Exam Context and the official exam guide to determine scope.
+11. **No answer-position bias** — Distribute the correct letter evenly across A, B, C and D (and across the pairs for select-two questions). Never let one letter dominate a session, and avoid three identical correct letters in a row. Decide the correct positions up front (for example, a shuffled answer key for the whole session) and write each question so the correct option lands in the planned position. Keep all options of similar length so that the longest option is not a giveaway.
 
 ## Important Notes
 

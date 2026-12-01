@@ -58,6 +58,14 @@ credentials.json
 templates/
 ExamResults/
 
+# ---- Local tool state / accidental clones ----------------------------------
+# Internal write-tracking folders created by local AI tooling.
+.cc-writes/
+# Accidental nested clone of this same repository.
+/sample-kiro-study-buddy/
+# Local AI tool settings (may contain personal paths/permissions).
+.claude/settings.local.json
+
 # ---- Logs and temp files ----------------------------------------------------
 *.log
 logs/

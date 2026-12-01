@@ -11,8 +11,37 @@ Grounded in official AWS documentation via a bundled MCP server. No guessing, no
 
 ---
 
+## 🇧🇷 Como passei na AWS Developer – Associate (DVA-C02) com este Study Buddy
+
+> Este repositório é um fork do [aws-samples/sample-kiro-study-buddy](https://github.com/aws-samples/sample-kiro-study-buddy), com as adaptações que usei para passar na **DVA-C02** em 30/11/2026. ✅
+
+**A jornada, em números:**
+
+| Etapa | Resultado |
+|---|---|
+| Simulados por domínio (10 questões cada) | D1 5/10 · D2 7/10 · D3 6/10 · D4 9/10 |
+| Revisão das questões erradas | 12/14 |
+| Simulado completo de 65 questões (2 dias antes da prova) | 34/65 (**52%**) |
+| Revisão das 31 erradas, com cenários novos | 21/31 |
+| **Prova real** | **Aprovado** 🎉 |
+
+**O método:** em vez de reler documentação, estudar **o que eu errava**. Cada erro virava uma questão nova sobre o mesmo conceito, até eu acertar.
+
+**O que este fork adiciona:**
+
+- 🧪 **Simulador mais fiel à prova** (`steering/exam-simulator.md`): banner grande nas questões "Select TWO" (perdi pontos por não ver o aviso) e uma regra contra **vício de letra**, distribuindo as respostas certas entre A, B, C e D.
+- 🎓 **Skill DVA-C02 em português** (`.claude/skills/dva-c02/`): simulado por domínio com banco de questões, cronômetro e transcript.
+- 📚 **Material de estudo** (`study-materials/dva-c02/`), em `.md` e em PDF para ler no celular:
+  - **Estudo dos pontos fracos**: os 10 conceitos que mais errei, com modelo mental, como caem na prova e a armadilha.
+  - **Dicionário**: os termos que mais confundi, organizados por serviço, com os pares que mais confundem (Reserved ≠ Provisioned, Map ≠ Parallel...).
+
+Se você está estudando para uma certificação AWS, instale o power (veja [Installation](#installation)), peça um simulado e **revise só os seus erros**. Boa prova! 🚀
+
+---
+
 ## Table of Contents
 
+- [Como passei na DVA-C02](#-como-passei-na-aws-developer--associate-dva-c02-com-este-study-buddy)
 - [Why this power?](#why-this-power)
 - [Features](#features)
 - [Supported exams](#supported-exams)
